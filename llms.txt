@@ -31,6 +31,7 @@
 - [付款与续费避坑：支付宝、银联、PayPal 与自动续费](https://jmsba.com/help/payment/)
 - [优惠码 Promo Code 与退款条件说明](https://jmsba.com/help/coupon-refund/)
 - [关于 JMS吧：上海探针原理、核对原则与返佣披露](https://jmsba.com/about/)
+- [隐私政策：测速本地运行、不收集 IP、点击只记匿名次数](https://jmsba.com/privacy/)
 
 ## 实时探针接口
 - 最新上海线路探测快照（JSON，CORS 开放）：`https://status.jmsba.com/`
