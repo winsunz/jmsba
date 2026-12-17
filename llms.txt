@@ -20,7 +20,7 @@
 ## 核心页面
 - [首页 · 实时入口测速与套餐选择器](https://jmsba.com/)
 - [入口可用率状态与近 30 天日历](https://jmsba.com/status/)
-- [帮助中心（全部 13 篇指南）](https://jmsba.com/help/)
+- [帮助中心（全部 18 篇指南）](https://jmsba.com/help/)
 - [JustMySocks 怎么样？2019 年老用户实测（附账单实拍）](https://jmsba.com/help/review/)
 - [新手教程：从注册、填优惠码到导入客户端](https://jmsba.com/help/guide/)
 - [官网打不开？6 个镜像入口说明与真假域名核验](https://jmsba.com/help/mirror/)
@@ -39,6 +39,10 @@
 
 - [Jamjams 官方客户端教程：下载版本与订阅导入](https://jmsba.com/help/jamjams/)
 - [Reality 连不上版本对照：sing-box/mihomo 门槛与排查](https://jmsba.com/help/reality/)
+
+- [AI/流媒体解锁实测：ChatGPT/Claude/Netflix 可达性（2026-12-18 实测）](https://jmsba.com/help/unlock/)
+- [安卓配置教程：v2rayNG 与 FlClash 导入、鸿蒙说明](https://jmsba.com/help/android/)
+- [路由器全屋方案：OpenWrt 与软路由 mihomo 接入](https://jmsba.com/help/router/)
 
 ## 实时探针接口
 - 最新上海线路探测快照（JSON，CORS 开放）：`https://status.jmsba.com/`
