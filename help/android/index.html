@@ -13,11 +13,12 @@
 <h2>v2rayNG 导入步骤</h2>
 <ol>
 <li><a href="/">在发布页测入口</a>，从能打开的官网镜像登录后台，服务详情 Subscription 页签复制<b>普通订阅</b>链接（或准备扫二维码）。</li>
-<li>打开 v2rayNG，右上角菜单选「订阅设置」，点 + 添加，备注随便填，地址粘贴订阅链接，确认。</li>
-<li>回主界面，右上角菜单选「更新订阅」，节点列表刷出来。</li>
+<li>打开 v2rayNG，左上角菜单选「订阅分组」，点右上角 + 添加，备注随便填，地址粘贴订阅链接，确认。</li>
+<li>回订阅分组页点右上角刷新图标更新订阅，节点列表刷出来。</li>
 <li>选中一个节点，点右下角连接按钮；首次连接系统问是否允许 VPN 连接，允许。</li>
 <li>打开国外站点验证；连不上换节点或先看<a href="/help/reality/">Reality 版本对照</a>，v2rayNG 务必用新版。</li>
 </ol>
+<figure style="margin:16px 0"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px"><img src="https://jmsba.com/img/android-v2rayng-main.jpg" alt="v2rayNG 主界面配置项列表" loading="lazy" style="width:100%;border:1px solid var(--line);border-radius:10px"><img src="https://jmsba.com/img/android-v2rayng-sub.jpg" alt="v2rayNG 订阅分组页" loading="lazy" style="width:100%;border:1px solid var(--line);border-radius:10px"><img src="https://jmsba.com/img/android-v2rayng-addsub.jpg" alt="v2rayNG 添加订阅表单，URL 处粘贴普通订阅链接" loading="lazy" style="width:100%;border:1px solid var(--line);border-radius:10px"></div><figcaption style="color:var(--muted);font-size:13px;margin-top:8px">真机截图（2026-12-18，v2rayNG 2.3.15）：主界面 → 左上角菜单「订阅分组」→ 右上角 + 添加，URL 处粘贴普通订阅链接。截图为空表单，未填真实订阅。</figcaption></figure>
 <h2>FlClash 导入步骤</h2>
 <ol>
 <li>后台 Subscription 页签复制 <b>Clash/Mihomo YAML</b> 订阅链接（和 v2rayNG 用的不是同一条，别贴错，区别见<a href="/help/subscription/">订阅链接失效排查</a>）。</li>
@@ -25,6 +26,7 @@
 <li>启用该配置，在代理页选节点组和节点，打开开关连接。</li>
 <li>FlClash 内核是 mihomo，分流规则和电脑端 Clash Verge 一致，配置经验可参考<a href="/help/clash/">Clash 配置</a>。</li>
 </ol>
+<figure style="margin:16px 0"><img src="https://jmsba.com/img/android-flclash-disclaimer.jpg" alt="FlClash 首次打开的免责声明页" loading="lazy" style="width:min(360px,100%);border:1px solid var(--line);border-radius:10px"><figcaption style="color:var(--muted);font-size:13px;margin-top:8px">真机截图（2026-12-18，FlClash 0.9.6）：首次打开先过免责声明，点「同意」后需手动复述一句话确认（不支持粘贴，照着打完即可），之后再进配置页导入 YAML 订阅。</figcaption></figure>
 <h2>鸿蒙手机怎么办</h2>
 <p>鸿蒙（HarmonyOS）分两种：还能装安卓应用的旧版鸿蒙，按上面安卓步骤装 v2rayNG/FlClash 即可；纯血鸿蒙（HarmonyOS NEXT）不能直接装安卓应用，应用市场里的代理客户端选择有限且经常下架，本站未实测，不推荐具体应用——买套餐前先确认你的手机能装上能用的客户端，或者改用<a href="/help/router/">路由器全屋方案</a>让手机连 Wi-Fi 直接走代理。</p>
 <h2>常见问题</h2>
