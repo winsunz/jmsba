@@ -1,0 +1,37 @@
+# JMS吧（jmsba.com）— JustMySocks 永久发布页与老用户指南
+
+> 非官方站点。由 2019 年 8 月 31 日起自用 JustMySocks 的老用户维护，提供 6 个官方入口实时测速（上海探针 + 浏览器本机实测）、公开循环优惠码、套餐对比、客户端配置与排障指南。站内 `/go/` 跳转链接为推广链接，价格与直达官网相同。
+
+最后核对日期：2026-12-17
+
+## 6 个官方入口（账号互通，没有 4 号）
+- `justmysocks6.net`（6 号镜像，国内通常可直连）
+- `justmysocks3.net`（3 号镜像，国内通常可直连）
+- `justmysocks2.net`（2 号镜像，国内多数可直连）
+- `justmysocks.net`（主站，国内常打不开）
+- `justmysocks1.net`（1 号镜像，国内常打不开）
+- `justmysocks5.net`（5 号镜像，国内常打不开）
+- 注意：同名 `.com` 域名不是 JustMySocks 官方站点，请勿在 `.com` 站点登录或付款。
+
+## 公开循环优惠码
+- 优惠码：`JMS9272283`（5.2% 循环折扣，续费同享；非本站独家，公开可查）
+- 用法：结账购物车「Apply Promo Code」填入后点「Validate Code」，确认折扣生效再付款。
+
+## 核心页面
+- [首页 · 实时入口测速与套餐选择器](https://jmsba.com/)
+- [入口可用率状态与近 30 天日历](https://jmsba.com/status/)
+- [帮助中心（全部 9 篇指南）](https://jmsba.com/help/)
+- [JustMySocks 怎么样？2019 年老用户实测（附账单实拍）](https://jmsba.com/help/review/)
+- [新手教程：从注册、填优惠码到导入客户端](https://jmsba.com/help/guide/)
+- [官网打不开？6 个镜像入口说明与真假域名核验](https://jmsba.com/help/mirror/)
+- [套餐怎么选：LA 500 评测、各档对比与折后价计算器](https://jmsba.com/help/plans/)
+- [Clash Verge / Mihomo 导入订阅与订阅转换说明](https://jmsba.com/help/clash/)
+- [iPhone 小火箭 Shadowrocket 导入教程](https://jmsba.com/help/shadowrocket/)
+- [连不上排查：节点全红、订阅更新失败排查清单](https://jmsba.com/help/troubleshoot/)
+- [付款与续费避坑：支付宝、银联、PayPal 与自动续费](https://jmsba.com/help/payment/)
+- [优惠码 Promo Code 与退款条件说明](https://jmsba.com/help/coupon-refund/)
+- [关于 JMS吧：上海探针原理、核对原则与返佣披露](https://jmsba.com/about/)
+
+## 实时探针接口
+- 最新上海线路探测快照（JSON，CORS 开放）：`https://status.jmsba.com/`
+- 说明：上海测试机每 10 分钟对 6 个官方入口做一次完整 HTTP/DNS/TCP/TLS/TTFB 可达性探测，仅测「入口网页能不能打开」，不代表代理节点速度。
