@@ -85,10 +85,11 @@ footer{margin-top:48px;color:var(--muted);font-size:13px;border-top:1px solid va
 <p>第一次买大多数人选 LA 500（$5.88/月、500GB、5 台设备）：<a href="/go/buy-la500" target="_blank" rel="nofollow sponsored noopener">直达 LA 500 订购页</a>（推广链接，价格与官网直达相同）。</p>
 
 <footer>
-本站为老用户自维护的发布页，非 JustMySocks 官方；入口状态来自上海探针与本机浏览器检测，仅供参考。主站：<a href="https://jmsba.com/">jmsba.com</a> · 本页：jmsba.pages.dev
+本站为老用户自维护的发布页，非 JustMySocks 官方；入口状态来自上海探针与本机浏览器检测，仅供参考。主站：<a href="https://jmsba.com/">jmsba.com</a> · 本页：<span id="this-host">备用发布页</span>
 </footer>
 </main>
 <script>
+document.getElementById('this-host').textContent=location.hostname;
 var ENTRIES=[['jms6','justmysocks6.net'],['jms3','justmysocks3.net'],['jms2','justmysocks2.net'],['jms','justmysocks.net'],['jms1','justmysocks1.net'],['jms5','justmysocks5.net']];
 function setRow(id,ok,ms,label){
 var row=document.getElementById('row-'+id);if(!row)return;
