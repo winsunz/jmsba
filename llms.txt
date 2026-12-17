@@ -37,6 +37,9 @@
 - [关于 JMS吧：上海探针原理、核对原则与返佣披露](https://jmsba.com/about/)
 - [隐私政策：测速本地运行、不收集 IP、点击只记匿名次数](https://jmsba.com/privacy/)
 
+- [Jamjams 官方客户端教程：下载版本与订阅导入](https://jmsba.com/help/jamjams/)
+- [Reality 连不上版本对照：sing-box/mihomo 门槛与排查](https://jmsba.com/help/reality/)
+
 ## 实时探针接口
 - 最新上海线路探测快照（JSON，CORS 开放）：`https://status.jmsba.com/`
 - 说明：上海测试机每 10 分钟对 6 个官方入口做一次完整 HTTP/DNS/TCP/TLS/TTFB 可达性探测，仅测「入口网页能不能打开」，不代表代理节点速度。
