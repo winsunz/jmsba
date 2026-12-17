@@ -20,7 +20,7 @@
 ## 核心页面
 - [首页 · 实时入口测速与套餐选择器](https://jmsba.com/)
 - [入口可用率状态与近 30 天日历](https://jmsba.com/status/)
-- [帮助中心（全部 12 篇指南）](https://jmsba.com/help/)
+- [帮助中心（全部 13 篇指南）](https://jmsba.com/help/)
 - [JustMySocks 怎么样？2019 年老用户实测（附账单实拍）](https://jmsba.com/help/review/)
 - [新手教程：从注册、填优惠码到导入客户端](https://jmsba.com/help/guide/)
 - [官网打不开？6 个镜像入口说明与真假域名核验](https://jmsba.com/help/mirror/)
@@ -33,6 +33,7 @@
 - [v2rayN 配置教程：订阅导入与旧版本连不上处理](https://jmsba.com/help/v2rayn/)
 - [续费教程：到期续费、循环折扣与自动续费](https://jmsba.com/help/renew/)
 - [优惠码 Promo Code 与退款条件说明](https://jmsba.com/help/coupon-refund/)
+- [节点延迟实测记录：广州家庭宽带 5 个 VLESS 节点中位数 136–324 ms（2026-12-18 凌晨）](https://jmsba.com/help/speedtest/)
 - [关于 JMS吧：上海探针原理、核对原则与返佣披露](https://jmsba.com/about/)
 - [隐私政策：测速本地运行、不收集 IP、点击只记匿名次数](https://jmsba.com/privacy/)
 
