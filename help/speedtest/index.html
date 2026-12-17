@@ -30,7 +30,7 @@
 <p>5 个节点延迟中位数在 <b>136–324 ms</b> 之间。最快的节点 A 中位数 136 ms，但有一轮冲到 633 ms；节点 B、C、D 波动小，基本稳定在 160–245 ms；节点 E 最慢，中位数 324 ms。</p>
 <p class="tip"><b>「检查通过 5/10」不是节点挂了一半。</b>家里配置了两组健康检查、测试目标不同：其中一组目标对 4 个节点每轮都超时，另一组 5 个节点全部通过。面板按最后一轮结果显示存活状态，所以看起来只有 1 个节点「活着」，实际 5 个都能用。这也说明：延迟和存活数字强依赖测试目标，单看面板颜色会误判，排查方法见<a href="/help/troubleshoot/">连不上排查</a>。</p>
 
-<figure class="shot"><img src="/img/zashboard-proxies-20261218.jpg" alt="zashboard 面板中 JustMySocks 节点组与延迟，节点名已打码" width="1440" height="770" loading="lazy">
+<figure class="shot"><img src="https://jmsba.com/img/zashboard-proxies-20261218.jpg" alt="zashboard 面板中 JustMySocks 节点组与延迟，节点名已打码" width="1440" height="770" loading="lazy">
 <figcaption>实测当晚的 zashboard 面板（mihomo 网关）：自动测速组里 5 个 VLESS 节点，节点名含服务器地址已打码为「JMS 节点」。面板只显示其中一个节点的延迟数字，其余节点的历史延迟见上表。</figcaption></figure>
 
 <h2>怎么读这组数字</h2>
