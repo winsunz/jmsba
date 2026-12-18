@@ -2,7 +2,7 @@
 
 > 非官方站点。由 2019 年 8 月 31 日起自用 JustMySocks 的老用户维护，提供 6 个官方入口实时测速（上海探针 + 浏览器本机实测）、公开循环优惠码、套餐对比、客户端配置与排障指南。站内 `/go/` 跳转链接为推广链接，价格与直达官网相同。
 
-最后核对日期：2026-12-17
+最后核对日期：2026-12-18
 
 ## 6 个官方入口（账号互通，没有 4 号）
 - `justmysocks6.net`（6 号镜像，国内通常可直连）
@@ -20,7 +20,7 @@
 ## 核心页面
 - [首页 · 实时入口测速与套餐选择器](https://jmsba.com/)
 - [入口可用率状态与近 30 天日历](https://jmsba.com/status/)
-- [帮助中心（全部 19 篇指南）](https://jmsba.com/help/)
+- [帮助中心（全部 22 篇指南）](https://jmsba.com/help/)
 - [JustMySocks 怎么样？2019 年老用户实测（附账单实拍）](https://jmsba.com/help/review/)
 - [新手教程：从注册、填优惠码到导入客户端](https://jmsba.com/help/guide/)
 - [官网打不开？6 个镜像入口说明与真假域名核验](https://jmsba.com/help/mirror/)
@@ -48,3 +48,7 @@
 ## 实时探针接口
 - 最新上海线路探测快照（JSON，CORS 开放）：`https://status.jmsba.com/`
 - 说明：上海测试机每 10 分钟对 6 个官方入口做一次完整 HTTP/DNS/TCP/TLS/TTFB 可达性探测，仅测「入口网页能不能打开」，不代表代理节点速度。
+
+- [新手购买闭环：注册、支付宝付款、下载客户端到导入连通（官网无微信支付）](https://jmsba.com/help/start/)
+- [优惠码失效/不能用自查：Validate Code、抄错、续费折扣与假码辨别](https://jmsba.com/help/coupon-invalid/)
+- [安全吗/真假官网辨别：2019 账单、上海探针 119 轮记录、同名 .com 假站避坑](https://jmsba.com/help/safe/)
